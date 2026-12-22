@@ -2,8 +2,8 @@ import droppauction from "../assets/droppauction.png";
 import dropplanding from "../assets/dropplanding.png";
 import storefrontlanding from "../assets/storefrontlanding.png";
 import storefrontproduct from "../assets/storefrontproduct.png";
-import bloglandingpage from "../assets/bloglandingpage.png";
-import blogcarousel from "../assets/blogcarousel.png";
+// import bloglandingpage from "../assets/bloglandingpage.png";
+// import blogcarousel from "../assets/blogcarousel.png";
 import holidazelandingpage from "../assets/holidazelandingpage.png"
 import holidazecalendar from "../assets/holidazecalendar.png"
 
