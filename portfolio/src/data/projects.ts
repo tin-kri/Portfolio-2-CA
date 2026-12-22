@@ -1,8 +1,11 @@
-import image from "../assets/placeholder.jpg";
 import droppauction from "../assets/droppauction.png";
 import dropplanding from "../assets/dropplanding.png";
 import storefrontlanding from "../assets/storefrontlanding.png";
 import storefrontproduct from "../assets/storefrontproduct.png";
+import bloglandingpage from "../assets/bloglandingpage.png";
+import blogcarousel from "../assets/blogcarousel.png";
+import holidazelandingpage from "../assets/holidazelandingpage.png"
+import holidazecalendar from "../assets/holidazecalendar.png"
 
 export interface Project {
   id: string;
@@ -25,8 +28,8 @@ export const projects = [
     title: "DROPP",
     image: dropplanding,
     image2: droppauction,
-    alt: "picture of project",
-    alt2: "",
+    alt: "landing page for the auction page",
+    alt2: "Product detail page for the auction store",
     caption: "DROPP, auction item detail page.",
     description:
       "An online auction platform where users can list items, place bids and track auctions in real time, built with vanilla JavaScript, Vite and Tailwind CSS on top of the Noroff Auction API.",
@@ -43,20 +46,45 @@ export const projects = [
     liveUrl: "https://dropp-semester-project-2.netlify.app/",
     githubUrl: "https://github.com/tin-kri/Semester-Project-2",
   },
+  // {
+  //   title: "Blog",
+  //   id: "exam-project",
+  //   image: bloglandingpage,
+  //   image2: blogcarousel,
+  //   alt: "landing page for the blog project",
+  //   alt2: "close up of the carousel in the blog project",
+  //   caption: "Latest blog posts carousel",
+  //   description:
+  //     "A blog website built as my first-year exam project at Noroff, using WordPress as a headless CMS via the WordPress REST API.",
+  //   main: "The site's content is stored in a WordPress installation used as a headless CMS, and the front end fetches and renders it dynamically with JavaScript. The landing page features a custom JavaScript carousel showcasing the latest posts. The blog page initially displays the first nine posts, with a view more option that loads additional posts below the existing ones. Each blog post page is built dynamically using a query string parameter taken from the link the user clicks. On the post pages, clicking an image opens it in a modal for a larger view, and clicking outside the image closes it. The contact page uses JavaScript form validation to make sure user input is correct before submission.",
+  //   stack: ["JavaScript", "HTML", "CSS", "WordPress"],
+  //   githubUrl: "https://github.com/tin-kri/project-exam-1-tin-kri",
+  //   liveUrl: "https://lambent-llama-93fe7c.netlify.app/",
+  // },
+
   {
-    title: "Blog",
-    id: "exam-project",
-    image: image,
-    image2: storefrontproduct,
-    alt: "picture of project",
-    alt2: "",
-    caption: "This is the landing page ",
+    title: "Holidaze",
+    id: "exam-holidaze",
+    image: holidazelandingpage,
+    image2: holidazecalendar,
+    alt: "landing page for the Holidaze venue booking site",
+    alt2: "close up of the availability calendar on a Holidaze venue page",
+    caption: "Venue availability calendar",
     description:
-      "A blog website built as my first-year exam project at Noroff, using WordPress as a headless CMS via the WordPress REST API.",
-    main: "The site's content is stored in a WordPress installation used as a headless CMS, and the front end fetches and renders it dynamically with JavaScript. The landing page features a custom JavaScript carousel showcasing the latest posts. The blog page initially displays the first nine posts, with a view more option that loads additional posts below the existing ones. Each blog post page is built dynamically using a query string parameter taken from the link the user clicks. On the post pages, clicking an image opens it in a modal for a larger view, and clicking outside the image closes it. The contact page uses JavaScript form validation to make sure user input is correct before submission.",
-    stack: ["JavaScript", "HTML", "CSS", "WordPress"],
-    githubUrl: "https://github.com/tin-kri/project-exam-1-tin-kri",
-    liveUrl: "https://lambent-llama-93fe7c.netlify.app/",
+      "A venue booking platform built as my final exam project at Noroff, using React, TypeScript and the Noroff Holidaze API.",
+    main: "Holidaze has two sides: customers browse, search and book venues, and venue managers create, edit and delete their own venues and see the bookings made on them. Venues can be sorted by price, rating or newest. Each venue page has an availability calendar where booked dates are disabled, and bookings are checked against the venue's guest capacity. Users register with a stud.noroff.no email, and the login session is stored with Zustand so it survives a page reload. Users can also update their avatar and view upcoming and previous bookings. I chose Vite and React Router over Next.js so I could set up routing, data fetching and the build myself. Zod validates the venue form, and I used Tailwind with shadcn/ui components. I built accessibility in from the start using semantic HTML and as little ARIA as possible, then checked it with axe and WAVE. Vitest covers the booking logic, including a daylight-saving edge case, and Playwright tests the real login and browsing flows.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Vite",     
+      "Tailwind",
+      "Zustand",
+      "Zod",
+      "Vitest",
+      "Playwright",
+    ],
+    githubUrl: "https://github.com/tin-kri/Project-Exam-2-FED2",
+    liveUrl: "https://holidaze-venue-finder.netlify.app",
   },
   {
     title: "StoreFront",
